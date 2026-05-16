@@ -1,0 +1,14 @@
+{
+  "name": "Antiochia Event Catering",
+  "short_name": "Antiochia",
+  "icons": [
+    {
+      "src": "/assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#1f1d1a",
+  "background_color": "#fbf7ef",
+  "display": "standalone"
+}
